@@ -15,11 +15,11 @@ flowchart LR
 
 ## Pembagian Peran Anggota Kelompok (Maksimal 3 Orang)
 
-| Peran | Tanggung Jawab Utama |
-| :---- | :------------------- |
-| **Anggota 1 — Lead System Architect & Security Engineer** | Arsitektur Zustand UDF & tipe/normalisasi `initial`, enkripsi `expo-secure-store`, Architect's Audit Protocol, dan konfigurasi EAS APK (`eas.json`). |
-| **Anggota 2 — Lead Frontend & Performance Specialist** | UI deklaratif & Flexbox responsif, `ReportFormModal`, `SkeletonLoader`, `ReportCard`, `FilterBar`, optimasi 60 FPS (`React.memo`, `useMemo`, `useCallback`), Reanimated, dan UI integration tests. |
-| **Anggota 3 — Lead Hardware & Spatial/Network Engineer** | Peta interaktif & LBS (`useLocationTracking`, `distanceInterval` adaptif), Haversine & Geofencing, Scoped Storage (`expo-file-system`), foto watermark Just-In-Time, RxJS Pipeline, dan Realtime + Offline Queue. |
+| Peran | Nama / NIM | Tanggung Jawab Utama |
+| :---- | :--------- | :------------------- |
+| **Anggota 1 — Lead System Architect & Security Engineer** | Muhammad Diandra Adzka Surya (202410370110024) | Arsitektur Zustand UDF & tipe/normalisasi `initial`, enkripsi `expo-secure-store`, Architect's Audit Protocol, dan konfigurasi EAS APK (`eas.json`). |
+| **Anggota 2 — Lead Frontend & Performance Specialist** | Firdaus Firmansyah Emha (202410370110039) | UI deklaratif & Flexbox responsif, `ReportFormModal`, `SkeletonLoader`, `ReportCard`, `FilterBar`, optimasi 60 FPS (`React.memo`, `useMemo`, `useCallback`), Reanimated, dan UI integration tests. |
+| **Anggota 3 — Lead Hardware & Spatial/Network Engineer** | Budi Anantha Trikurnia Irawan (202410370110337) | Peta interaktif & LBS (`useLocationTracking`, `distanceInterval` adaptif), Haversine & Geofencing, Scoped Storage (`expo-file-system`), foto watermark Just-In-Time, RxJS Pipeline, dan Realtime + Offline Queue. |
 
 ## Integrasi Prototipe Awal (`initial/` → `THE_Project/`)
 
