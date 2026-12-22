@@ -14,11 +14,11 @@
 | **Package Android** | `id.ac.civicreport.sdg11` |
 | **Konfigurasi Build** | Expo EAS (`eas.json` — profil `preview` & `production-apk` menghasilkan `.apk`) |
 
-| Peran Anggota | Area Fokus & Kontribusi Utama | Nama / NIM (Lengkapi) |
-| :------------ | :---------------------------- | :-------------------- |
-| **Anggota 1**: Lead System Architect & Security Engineer | Arsitektur global Zustand UDF (`src/store/`), tipe & normalisasi `initial` (`src/types/report.ts`), enkripsi `expo-secure-store` (`src/services/secureIdentityService.ts`), Architect's Audit Protocol, dan konfigurasi EAS APK (`eas.json`). | *(Isi Nama & NIM)* |
-| **Anggota 2**: Lead Frontend & Performance Specialist | UI deklaratif & Flexbox responsif (`useWindowDimensions`), `ReportFormModal`, `SkeletonLoader`, `ReportCard`, `FilterBar`, optimasi 60 FPS (`React.memo`, `useMemo`, `useCallback`), Reanimated micro-interactions, dan test integrasi UI. | *(Isi Nama & NIM)* |
-| **Anggota 3**: Lead Hardware & Spatial/Network Engineer | Peta interaktif & LBS (`useLocationTracking`, `distanceInterval` adaptif), Haversine & Geofencing & Deteksi Duplikat 50 m, Scoped Storage (`vaultService.ts`), foto watermark Just-In-Time, RxJS Pipeline, dan Supabase Realtime + Offline Queue. | *(Isi Nama & NIM)* |
+| Peran Anggota | Area Fokus & Kontribusi Utama | Nama / NIM |
+| :------------ | :---------------------------- | :--------- |
+| **Anggota 1**: Lead System Architect & Security Engineer | Arsitektur global Zustand UDF (`src/store/`), tipe & normalisasi `initial` (`src/types/report.ts`), enkripsi `expo-secure-store` (`src/services/secureIdentityService.ts`), Architect's Audit Protocol, dan konfigurasi EAS APK (`eas.json`). | Muhammad Diandra Adzka Surya (202410370110024) |
+| **Anggota 2**: Lead Frontend & Performance Specialist | UI deklaratif & Flexbox responsif (`useWindowDimensions`), `ReportFormModal`, `SkeletonLoader`, `ReportCard`, `FilterBar`, optimasi 60 FPS (`React.memo`, `useMemo`, `useCallback`), Reanimated micro-interactions, dan test integrasi UI. | Firdaus Firmansyah Emha (202410370110039) |
+| **Anggota 3**: Lead Hardware & Spatial/Network Engineer | Peta interaktif & LBS (`useLocationTracking`, `distanceInterval` adaptif), Haversine & Geofencing & Deteksi Duplikat 50 m, Scoped Storage (`vaultService.ts`), foto watermark Just-In-Time, RxJS Pipeline, dan Supabase Realtime + Offline Queue. | Budi Anantha Trikurnia Irawan (202410370110337) |
 
 ---
 
